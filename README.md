@@ -1,3 +1,5 @@
+> Based on [perryvegehan/UPI_Without_Internet](https://github.com/perryvegehan/UPI_Without_Internet). I set it up and ran it locally, and tested it on Java 27.
+
 # UPI Offline Mesh — Demo
 
 A Spring Boot backend that demonstrates **offline UPI payments routed through a Bluetooth-style mesh network**. You're in a basement with zero connectivity. You send your friend ₹500. Your phone encrypts the payment, broadcasts it to nearby phones, and the packet hops device-to-device until *some* phone walks outside, gets 4G, and silently uploads it to this backend. The backend decrypts, deduplicates, and settles.
